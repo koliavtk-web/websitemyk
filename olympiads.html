@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uk"><head>
+<meta charset="utf-8"><meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Олімпіади · Інформатика · Микола Кащук</title>
+<meta content="Олімпіади · Інформатика · Микола Кащук" name="description">
+
+
+<link href="img/1.png" rel="icon"><link href="assets/site.css" rel="stylesheet"><link href="assets/offline.css" rel="stylesheet"><script defer src="assets/materials.js"></script><script defer src="assets/site.js"></script><script defer src="assets/offline.js"></script></head><body class="school-layout" data-root=""><a class="skip" href="#main">До вмісту</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><img alt="" height="40" src="img/1.png" width="40">Інформатика</a>
+<button aria-controls="menu" aria-expanded="false" class="toggle" type="button">Меню</button>
+<nav aria-label="Основне меню" class="menu" id="menu"><a class="" href="index.html">Головна</a><a class="" href="catalog.html">Усі матеріали</a><span class="navtitle">Практика</span><a class="" href="students/Pschool.html">Ліцей №9</a><a class="" href="students/Puchulusha.html">Коледж сфери послуг</a><a class="" href="students/Pkolledz.html">Фаховий коледж НУХТ</a><span class="navtitle">Методика</span><a class="" href="reports.html">Звітні роботи</a><a class="" href="students/preparation.html">Підготовка до практики</a><span class="navtitle">Навчання</span><a class="" href="materials.html">Учням і вчителям</a><a class="" href="classes.html">Класи</a><a class="" href="materials.html#parents">Батькам</a><a class="" href="projects.html">Проєкти</a><a aria-current="page" class="" href="olympiads.html">Олімпіади</a><a class="" href="news.html">Новини</a><a class="" href="about_me.html">Про мене</a></nav></div></header>
+<main class="wrap" id="main"><nav aria-label="Шлях сторінки" class="crumb"><a class="" href="index.html">Головна</a><span aria-hidden="true">/</span><span>Олімпіади</span></nav>
+<div class="intro"><h1>Олімпіади з інформатики</h1><p>Спробуйте розв’язати задачу самостійно, а потім відкрийте пояснення та приклад на Python.</p></div><div class="block additions" data-sections="olympiads" hidden=""></div><section><div class="row"><h2>Тренувальні задачі</h2></div>
+<article class="box text"><h3>Поділ на команди</h3><p>На змагання прийшло 29 учнів. Кожна команда має складатися з чотирьох учасників. Скільки повних команд можна сформувати та скільки учнів залишиться?</p><details><summary>Пояснення та код</summary><p>Ціла частина від ділення дає кількість команд, остача — кількість учнів без команди. Виходить 7 команд і 1 учень.</p><pre><code>n = 29
+print(n // 4, n % 4)</code></pre></details></article><article class="box text"><h3>Найдовша серія</h3><p>За кожну правильну відповідь учень отримує 1, за неправильну — 0. Знайдіть найдовшу серію одиниць у послідовності 1, 1, 0, 1, 1, 1, 0, 1.</p><details><summary>Пояснення та код</summary><p>Ведіть два лічильники. Поточна серія обнуляється після нуля, а найбільша зберігається. Відповідь — 3.</p><pre><code>best = run = 0
+for x in [1, 1, 0, 1, 1, 1, 0, 1]:
+    run = run + 1 if x else 0
+    best = max(best, run)
+print(best)</code></pre></details></article><article class="box text"><h3>Пари із заданою сумою</h3><p>Скільки пар елементів із різними індексами мають суму 8 у списку [1, 7, 4, 4, 7]? Порядок у парі не враховуйте.</p><details><summary>Пояснення та код</summary><p>Для кожного числа x додайте кількість раніше знайдених чисел зі значенням 8 − x. Лише після цього запишіть поточне число. Дві пари дають 1 і 7, ще одну — дві четвірки. Разом 3.</p><pre><code>seen = {}
+count = 0
+for x in [1, 7, 4, 4, 7]:
+    count += seen.get(8 - x, 0)
+    seen[x] = seen.get(x, 0) + 1
+print(count)</code></pre></details></article></section>
+<section><div class="row"><h2>Де тренуватися</h2></div>
+<div class="grid two">
+<a class="card" href="https://oi.in.ua/" rel="noopener noreferrer" target="_blank" title="Потрібен інтернет"><span aria-hidden="true" class="icon"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 3h10v6a5 5 0 0 1-10 0zM7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5M12 14v6m-5 1h10"></path></svg></span><h3>Олімпіадна інформатика</h3><p>Новини змагань, умови задач і матеріали для підготовки.</p><span class="webmark">↗</span></a>
+<a class="card" href="https://eolymp.com/uk/" rel="noopener noreferrer" target="_blank" title="Потрібен інтернет"><span aria-hidden="true" class="icon"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 3l-4 18"></path></svg></span><h3>Eolymp</h3><p>Задачі з автоматичною перевіркою програм.</p><span class="webmark">↗</span></a></div></section>
+</main>
+<footer><div class="wrap foot"><strong>© Микола Кащук</strong><div><a href="about_me.html#contacts">Контакти</a></div></div></footer>
+</body></html>
