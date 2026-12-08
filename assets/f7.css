@@ -1,0 +1,23 @@
+.f7-cards { margin-top: 1.25rem }
+.f7-cards .card p { margin: 0 }
+.f7-group { scroll-margin-top: 1rem }
+.f7-group > .grouphead, .f7-group > .workgroup { margin-top: 1.25rem }
+.f7-group > p:last-child { margin-top: 1rem; font-size: .95rem }
+.packet-task, .f7-resource { margin-top: 1rem }
+.packet-task #sample { color: var(--ink); font-weight: 650 }
+.packet-task .actions { flex-wrap: wrap; margin-top: .45rem }
+.packet-task input { width: 12rem; max-width: 100%; padding: .55rem .8rem; border: 1px solid #657898; border-radius: 9px }
+.packet-task #result:not(:empty) { margin-top: 1rem; color: var(--ink); font-weight: 600 }
+.packet-task details { padding: .85rem 1rem }
+.packet-task code { white-space: nowrap }
+@media (min-width: 960px) {
+  .f7-cards { grid-template-columns: repeat(6,minmax(0,1fr)) }
+  .f7-cards .card { grid-column: span 2 }
+  .f7-cards .card:nth-child(n+4) { grid-column: span 3 }
+}
+@media (min-width: 641px) and (max-width: 959px) {
+  .f7-cards { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .f7-cards .card:last-child { grid-column: 1 / -1 }
+}
+@media (max-width: 640px) { .f7-cards { grid-template-columns: 1fr } }
+@media print { .packet-task form, .f7-group > p:last-child { display:none } }
